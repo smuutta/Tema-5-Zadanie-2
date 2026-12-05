@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Решение квадратного уравнения</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="py-4">
+    <div class="container">
+      <h1 class="text-center display-5">Решение квадратного уравнения</h1>
+      <p class="equation text-center mb-0">ax<sup>2</sup> + bx + c = 0</p>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <div class="row g-4 align-items-center">
+      <section class="col-lg-4" aria-labelledby="rule-title">
+        <div class="rule-card p-3 rounded-3">
+          <h2 class="h5 text-center mb-3" id="rule-title">Как найти корни</h2>
+          <div class="discriminant p-3 rounded text-center mb-3">
+            <strong>Дискриминант</strong><br>
+            D = b<sup>2</sup> − 4ac
+          </div>
+          <div class="row g-2 align-items-center mb-2">
+            <div class="col-4"><span class="badge text-bg-success w-100 p-2">D &gt; 0</span></div>
+            <div class="col-8">Два корня</div>
+          </div>
+          <div class="row g-2 align-items-center mb-2">
+            <div class="col-4"><span class="badge text-bg-warning w-100 p-2">D = 0</span></div>
+            <div class="col-8">Один корень</div>
+          </div>
+          <div class="row g-2 align-items-center">
+            <div class="col-4"><span class="badge text-bg-danger w-100 p-2">D &lt; 0</span></div>
+            <div class="col-8">Нет действительных корней</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="col-lg-4" aria-label="Коэффициенты уравнения">
+        <form id="square-form" class="p-2" novalidate>
+          <div class="mb-3">
+            <label for="coefficient-a" class="form-label">A</label>
+            <input class="form-control" id="coefficient-a" type="number" step="any" value="1" required>
+            <div class="invalid-feedback">Введите коэффициент A.</div>
+          </div>
+          <div class="mb-3">
+            <label for="coefficient-b" class="form-label">B</label>
+            <input class="form-control" id="coefficient-b" type="number" step="any" value="1" required>
+            <div class="invalid-feedback">Введите коэффициент B.</div>
+          </div>
+          <div class="mb-3">
+            <label for="coefficient-c" class="form-label">C</label>
+            <input class="form-control" id="coefficient-c" type="number" step="any" value="1" required>
+            <div class="invalid-feedback">Введите коэффициент C.</div>
+          </div>
+          <button class="btn btn-primary" type="submit">Рассчитать</button>
+        </form>
+      </section>
+
+      <section class="col-lg-4" aria-labelledby="solution-title">
+        <div class="solution-box text-center p-3">
+          <h2 class="h3 fw-semibold" id="solution-title">Решение</h2>
+          <p class="solution-text mb-0" id="result" aria-live="polite">Корней нет. D &lt; 0</p>
+        </div>
+      </section>
+    </div>
+    <hr class="mt-4">
+  </main>
+
+  <script src="square.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+body {
+  color: #172b45;
+}
+
+header {
+  color: #18395c;
+}
+
+.equation {
+  font-size: 2rem;
+}
+
+.rule-card {
+  background: linear-gradient(#fff7df, #ffe2cc);
+}
+
+.discriminant {
+  color: #7a1d1d;
+  background-color: #fff;
+  border: 1px solid #ef9898;
+}
+
+.solution-text {
+  font-size: 1.35rem;
+  white-space: pre-line;
+}
+
+@media (max-width: 575px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}
