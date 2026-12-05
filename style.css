@@ -30,3 +30,36 @@ header {
     font-size: 2rem;
   }
 }
+
+#deposit {
+  color: #172b45;
+}
+
+#deposit .form-label {
+  margin-bottom: 0.25rem;
+}
+
+.deposit-table th {
+  font-size: 1.1rem;
+}
+
+.deposit-chart {
+  display: flex;
+  height: 110px;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.deposit-bar {
+  width: 36px;
+  height: 88px;
+}
+
+.deposit-bar.before {
+  background-color: #ff0000;
+}
+
+.deposit-bar.after {
+  height: 100px;
+  background-color: #008000;
+}

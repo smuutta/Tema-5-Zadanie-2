@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Решение квадратного уравнения</title>
+  <title>Калькуляторы: уравнение и вклад</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -68,8 +68,57 @@
       </section>
     </div>
     <hr class="mt-4">
+  <section class="container pb-5" id="deposit">
+    <hr class="mb-4">
+    <h2 class="text-center display-5 mb-4">Депозитный калькулятор</h2>
+    <div class="row g-4 align-items-start">
+      <div class="col-md-6">
+        <form id="deposit-form" novalidate>
+          <div class="mb-2">
+            <label for="deposit-initial" class="form-label">Сумма вклада:</label>
+            <input class="form-control" id="deposit-initial" type="number" min="1" step="any" value="10000" required>
+            <div class="invalid-feedback">Введите сумму вклада.</div>
+          </div>
+          <div class="mb-2">
+            <label for="deposit-term" class="form-label">Срок вклада:</label>
+            <select class="form-select" id="deposit-term" required>
+              <option value="12">12 (1 год)</option>
+              <option value="24">24 (2 года)</option>
+              <option value="30" selected>30 (2.5 года)</option>
+              <option value="36">36 (3 года)</option>
+              <option value="60">60 (5 лет)</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="deposit-rate" class="form-label">Годовая процентная ставка:</label>
+            <input class="form-control" id="deposit-rate" type="number" min="0" step="any" value="5" required>
+            <div class="invalid-feedback">Введите процентную ставку.</div>
+          </div>
+          <button class="btn btn-primary" type="submit">Рассчитать</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <table class="table text-center align-middle deposit-table">
+          <thead>
+            <tr><th scope="col">Было</th><th scope="col">Станет</th></tr>
+          </thead>
+          <tbody>
+            <tr><td id="deposit-before">10000</td><td id="deposit-after">11297</td></tr>
+            <tr>
+              <td><div class="deposit-chart"><div class="deposit-bar before" id="bar-before"></div></div></td>
+              <td><div class="deposit-chart"><div class="deposit-bar after" id="bar-after"></div></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   </main>
 
   <script src="square.js"></script>
+  <script src="calculate.js"></script>
 </body>
 </html>
+
+
